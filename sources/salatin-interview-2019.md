@@ -1,0 +1,26 @@
+---
+id: salatin-interview-2019
+title: "Joel Salatin And Polyface Farm: Stewards of Creation"
+author: "Annie Corrigan (interview with Joel Salatin)"
+type: "interview transcript"
+url: "https://www.ipm.org/show/eartheats/2019-10-29/joel-salatin-complete-interview"
+date_published: "2019-10-29"
+date_accessed: "2026-12-16"
+permission: "Link and original paraphrase only; reproduction permission not established. No complete underlying source saved."
+status: active
+---
+
+# Joel Salatin And Polyface Farm: Stewards of Creation
+
+[Original publication](https://www.ipm.org/show/eartheats/2019-10-29/joel-salatin-complete-interview)
+
+## Passages (original paraphrases; not verbatim excerpts)
+
+### P1 (Reluctant Celebrity)
+
+My summary: Salatin traces Polyface's nonchemical approach and lists grass-finished beef, pork linked to compost production, pastured poultry, eggs, turkeys and rabbits.
+
+### P2 (Christian-Libertarian-Environmentalist-Capitalist Farmer — species behavior discussion)
+
+My summary: Salatin emphasizes opportunities for pigs to root and cattle to graze; his values frame welfare and natural behavior.
+
