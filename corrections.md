@@ -14,3 +14,5 @@ Corrections to KB cards are not corrections to the original publication. Preserv
 | 2026-12-17 | C-101–140 | Split attribution confidence from evidence strength; remove indiscriminate conflict links. | all prior mentor claims |
 
 The review checked 15/29 sources; ChatGPT reopened examples and added excerpt anchors only when observed. Pending anchors and partial access mean the entire collection is not independently certified. No blind-session evaluation has yet passed.
+
+Second pass on 2026-12-17: excerpt anchors added to the remaining 16 collected passages using reopened originals or explicitly identified indexed original passages. Workshop handbook, Ridgedale holistic page, MU G6220 and G6950 were only available as indexed excerpts; the full underlying sources have not been verified. Updated Salatin interview and MU section locators and separated C-139's source description from KB assessment. This is not a complete independent audit.

@@ -5,7 +5,7 @@ author: "Ridgedale Farm / Richard Perkins"
 type: "farm management policy"
 url: "https://www.ridgedalepermaculture.com/managing-holistically.html"
 date_published: "undated"
-date_accessed: "2026-12-16"
+date_accessed: "2026-12-17"
 permission: "Link, brief excerpt for verification and original paraphrase only; reproduction permission not established. No complete underlying source saved."
 status: active
 ---
@@ -18,13 +18,13 @@ status: active
 
 ### P1 (Statement of purpose; Quality of life)
 
-Excerpt anchor: pending verification against the original passage; do not treat the paraphrase as a verified quotation.
+Excerpt anchor: “replicable, scalable and profitable farm enterprises” (indexed original passage; direct reopen unsuccessful)
 
 My summary: Ridgedale connects landscape regeneration, viable business enterprises and quality of life as mutually dependent objectives.
 
 ### P2 (Testing questions — Gross profit analysis)
 
-Excerpt anchor: pending verification against the original passage; do not treat the paraphrase as a verified quotation.
+Excerpt anchor: “Which enterprise contributes more to covering the overheads” (indexed original passage; direct reopen unsuccessful)
 
 My summary: The farm examines enterprises' relative contribution toward overhead when making decisions. Retrieved indexed passage; direct page open failed; recheck before quoting.
 

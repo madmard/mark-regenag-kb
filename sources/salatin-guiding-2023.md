@@ -5,7 +5,7 @@ author: "Joel Salatin"
 type: "author's public essay"
 url: "https://polyfacefarm.com/blog/guiding-principles"
 date_published: "2023-11-30"
-date_accessed: "2026-12-16"
+date_accessed: "2026-12-17"
 permission: "Link, brief excerpt for verification and original paraphrase only; reproduction permission not established. No complete underlying source saved."
 status: active
 ---
@@ -30,7 +30,7 @@ My summary: He favors transparent replication and sharing practical farm innovat
 
 ### P3 (10. QUALITY MUST ALWAYS GO UP)
 
-Excerpt anchor: pending verification against the original passage; do not treat the paraphrase as a verified quotation.
+Excerpt anchor: “QUALITY MUST ALWAYS GO UP” (original passage reopened)
 
 My summary: He calls for better ecological and product quality as the business grows, using earthworm abundance as a motivating goal, not a complete soil assessment.
 

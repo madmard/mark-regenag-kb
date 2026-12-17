@@ -20,4 +20,4 @@ status: active
 
 Excerpt anchor: “Obituary for Dr. Elaine Ingham”
 
-Source says / My summary: The institution announced the death of its founder in February 2026. Its October 16, 2025 retirement announcement said she would no longer teach or mentor. This corrects biographical status; historical publications remain evidence.
+Source says / My summary: The institution announced the death of its founder in February 2026. Its [October 16, 2025 retirement announcement](https://soilfoodweb.com/retirement-announcement-dr-elaine-ingham/) said she would no longer teach or mentor. This corrects biographical status; historical publications remain evidence.
