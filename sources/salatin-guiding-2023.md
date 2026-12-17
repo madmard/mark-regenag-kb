@@ -18,7 +18,7 @@ status: active
 
 ### P1 (1. NO SALES TARGETS)
 
-Excerpt anchor: “NO SALES TARGETS”
+Excerpt anchor: “never had a sales target, marketing plan, or business plan” (original sentence under heading 1, reopened 2026-12-17)
 
 My summary: Salatin says Polyface has avoided formal sales targets, marketing plans and business plans because pursuing sales can compromise values and relationships.
 

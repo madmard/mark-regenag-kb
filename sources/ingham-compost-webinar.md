@@ -5,7 +5,7 @@ author: "Soil Food Web Foundation; panel includes Elaine Ingham"
 type: "webinar description"
 url: "https://webinar.soilfoodweb.com/webinar-2-multiplying-the-beneficial-microbes/60203"
 date_published: "undated"
-date_accessed: "2026-12-16"
+date_accessed: "2026-12-17"
 permission: "Link, brief excerpt for verification and original paraphrase only; reproduction permission not established. No complete underlying source saved."
 status: active
 ---
@@ -28,3 +28,5 @@ Excerpt anchor: “increase their numbers”
 
 My summary: The stated goal is multiplication of desirable organisms. No safety assurance can be inferred from microscopy alone.
 
+
+Audit 2026-12-17: VERIFIED. Original webinar description and panel, two anchors; no video viewed, no safety assurance. https://webinar.soilfoodweb.com/webinar-2-multiplying-the-beneficial-microbes/60203

@@ -5,7 +5,7 @@ author: "Richard Perkins"
 type: "practitioner course overview"
 url: "https://www.richardperkins.co/market-gardening/"
 date_published: "undated"
-date_accessed: "2026-12-16"
+date_accessed: "2026-12-17"
 permission: "Link, brief excerpt for verification and original paraphrase only; reproduction permission not established. No complete underlying source saved."
 status: active
 ---
@@ -28,3 +28,5 @@ Excerpt anchor: “efficiently and productively”
 
 My summary: Perkins advocates efficient management alongside soil protection; the page describes content, not quantified field results.
 
+
+Audit 2026-12-17: VERIFIED. Direct course-description text and topic list P1 and P2. https://www.richardperkins.co/market-gardening/

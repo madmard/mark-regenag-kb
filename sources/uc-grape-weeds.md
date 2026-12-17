@@ -5,7 +5,7 @@ author: "University of California Statewide IPM Program"
 type: "crop-specific extension guidance"
 url: "https://ipm.ucanr.edu/agriculture/grape/integrated-weed-management/"
 date_published: "text updated July 2015"
-date_accessed: "2026-12-16"
+date_accessed: "2026-12-17"
 permission: "Link, brief excerpt for verification and original paraphrase only; reproduction permission not established. No complete underlying source saved."
 status: active
 ---
@@ -34,3 +34,5 @@ Excerpt anchor: “a good habitat for gophers, voles”
 
 My summary: Mulches can suppress seedlings and moderate moisture but may harbor rodents; perennial weeds may persist and woven fabric can be expensive. California guidance needs Missouri validation. Ignore chemical options for spray-free management.
 
+
+Audit 2026-12-17: VERIFIED. Original new vineyards, cultivation, cover crops and mulches subsections, all three anchors and limitations. California context. https://ipm.ucanr.edu/agriculture/grape/integrated-weed-management/

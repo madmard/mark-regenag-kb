@@ -29,6 +29,8 @@ Forage and plants feed animals; animals leave manure and residue; carefully mana
 - Build a short calendar and dashboard of measurements; record outcomes, costs, failures and new questions in journal. Only expand after re-evaluation.
 
 ## Gaps (do not fill with guesses)
-Sunbelt disease resistance; locally verified no-spray protocols; wildlife exclusion effectiveness; irrigation pressure/filtration design; forage capacity; cattle/sheep mineral compatibility and parasite plan; pig and rabbit diets; LGD handling and biosecurity; orchard and berry variety/pruning/grafting; greenhouse irrigation and nutrition; water quality; product-specific efficacy and historic residue testing; commercial-scale juice safety, bottling, and local regulations. This guide gives research direction, not definitive care or technical plans.
+Sunbelt disease resistance; locally verified no-spray protocols; wildlife exclusion effectiveness; irrigation pressure/filtration design; forage capacity; cattle/sheep mineral compatibility and parasite plan; pig and rabbit diets; LGD handling and biosecurity; orchard and berry variety/pruning and specific-tree graft compatibility (general grafting methods covered in G6971); greenhouse irrigation and nutrition; water quality; product-specific efficacy and historic residue testing; commercial-scale juice safety, bottling, and local regulations. This guide gives research direction, not definitive care or technical plans.
+
+See [proposed vineyard protocol](../vineyard-establishment-plan.md) for moved field measures and research needs.
 
 See [comparison and conflict decision guide](../../conflicts/three-experts-decision-guide.md) before selecting between sources.

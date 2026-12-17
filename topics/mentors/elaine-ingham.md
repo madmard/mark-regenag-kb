@@ -9,7 +9,7 @@ Ingham retired in October 2025 and died in February 2026 ([institutional announc
 - Living roots release carbon compounds used by microbes. Bacteria and fungi break down materials; protozoa and some nematodes consume microbes and recycle nutrients. Not all nematodes are beneficial.
 - Organisms can help particles stick together, supporting pore structure and water/air movement (C-109).
 - Ingham's group found initial growth and nitrogen uptake benefits from certain bacterial-feeding nematodes in a controlled blue grama experiment; the fungal-feeding treatment showed no equivalent benefit partly because the fungus alone supplied adequate N (C-110, C-140). This is direct research, not universal proof of microbial amendments or specific fungal:bacterial targets.
-- Her educational approach stresses matching biology to plant communities, including differences in microbial succession. The Foundation claims that fungal acidic enzymes lower local pH, slow nitrate formation and significantly inhibit weeds; it also describes pathogen suppression (C-111–112). KB assessment: Treat these as testable hypotheses for this farm, not crop-specific guarantees. A bulk pH test is a useful exploratory observation, not proof of this microscale mechanism.
+- Her educational approach stresses matching biology to plant communities, including differences in microbial succession. The current Foundation overview claims fungi acidify their surroundings, slow nitrate formation and favor desired plants through succession; the older School page separately asserts significant weed inhibition. The Foundation also describes pathogen suppression (C-111–112). KB assessment: Treat these as testable hypotheses for this farm, not crop-specific guarantees. A bulk pH test is a useful exploratory observation, not proof of this microscale mechanism.
 - Composting, extracts, brewed teas and microscopy are tools she uses to encourage or measure microbial communities. Her school emphasizes controlled conditions and assessment (C-113). Distinguish finished compost (solid material), extract (biological material suspended/extracted from compost), brewed tea (incubated preparation). The tools are not interchangeable.
 
 ## Best practices and farm translation
@@ -35,7 +35,8 @@ No evidence captured for degradation of a named historic herbicide on a specific
 - [Ingham and colleagues (1985), abstract, pp.119–140](../../sources/ingham-research-1985.md)
 - [Soil Biology Primer publisher record](../../sources/ingham-primer.md)
 - [Ingham interview](../../sources/ingham-interview.md)
-- [Soil Food Web Foundation — mechanism and hypotheses](../../sources/ingham-foundation.md)
+- [Soil Food Web Foundation — current mechanism and hypotheses](../../sources/ingham-foundation.md)
+- [Older School weed-suppression assertion](../../sources/ingham-school-weed-suppression.md)
 - [Biological amendment webinar description](../../sources/ingham-compost-webinar.md) and [training handbook excerpt](../../sources/ingham-workshop-2025.md)
 - [Competing compost-tea evidence](../../sources/uf-compost-tea.md); [Arizona safety guidance](../../sources/az-compost-tea.md)
 

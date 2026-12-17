@@ -5,7 +5,7 @@ author: "Soil Food Web Foundation (Ingham-derived approach; institutional attrib
 type: "practitioner educational page"
 url: "https://www.soilfoodweb.com/how-it-works/"
 date_published: "undated"
-date_accessed: "2026-12-16"
+date_accessed: "2026-12-17"
 permission: "Link, brief excerpt for verification and original paraphrase only; reproduction permission not established. No complete underlying source saved."
 status: active
 ---
@@ -32,7 +32,7 @@ My summary: It attributes soil aggregation in part to bacterial products and fun
 
 Excerpt anchor: “gradually acidify their surroundings”
 
-My summary: Source says: The Foundation claims that as the soil food web matures, weeds are naturally excluded, and beneficial fungi secrete acidic enzymes which lower local pH and slow conversion of nitrogen to nitrate. It claims significant weed inhibition.
+My summary: Source says: The current Foundation page claims that as soil food web succession advances weeds are naturally excluded; beneficial fungi secrete enzymes that acidify their surroundings and slow bacteria converting nitrogen to nitrate. It does not use the wording of significant growth inhibition. That stronger wording is separately captured on the [older School weed-suppression page](ingham-school-weed-suppression.md).
 
 KB assessment: This mechanism and its practical importance for Sunbelt grape establishment require independent crop-specific validation. A paired pH/nitrate test can explore the proposed mechanism; bulk soil pH does not directly measure fungal microsites or prove causality. Do not deliberately acidify soil or substitute biological amendments for immediate competition control.
 

@@ -34,3 +34,5 @@ Excerpt anchor: “several sickness outbreaks” (original passage reopened)
 
 My summary: The farm describes its own nonstandard animal-health practices and outbreaks. This is self-report, not transferable veterinary advice; do not omit vaccination, biosecurity or treatment based on it.
 
+
+Audit 2026-12-17: VERIFIED. Original three presentation descriptions, anchors in all three; claims are self-reported, not veterinary guidance. https://polyfacefarm.com/speaking

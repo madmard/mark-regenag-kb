@@ -34,7 +34,7 @@ Excerpt anchor: “nutrients are being released from the predators” (original 
 
 My summary: She stresses microbial immobilization and subsequent release of nutrients by predators. KB assessment: Her stronger contention that soil biology is indispensable to all root nutrient uptake should not be generalized from a limited study.
 
-### P4 (Solutions to Big Problems; earlier discussion of courses)
+### P4 (The Work Continues — description of Soil Food Web School courses)
 
 Excerpt anchor: “course on microscopy” (original passage reopened)
 

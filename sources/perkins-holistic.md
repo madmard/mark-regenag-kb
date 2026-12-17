@@ -28,3 +28,5 @@ Excerpt anchor: â€œWhich enterprise contributes more to covering the overheadsâ€
 
 My summary: The farm examines enterprises' relative contribution toward overhead when making decisions. Retrieved indexed passage; direct page open failed; recheck before quoting.
 
+
+Audit 2026-12-17: STILL UNVERIFIABLE (direct); indexed passage supports. Direct page failed; original indexed text includes both anchors and triple bottom line. https://www.ridgedalepermaculture.com/managing-holistically.html

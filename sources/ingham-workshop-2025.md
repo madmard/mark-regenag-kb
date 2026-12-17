@@ -20,5 +20,7 @@ status: active
 
 Excerpt anchor: “compost extract and a compost tea” (indexed original passage; direct reopen unsuccessful)
 
-My summary: Training covers aerobic compost piles, nematode and protozoan preparations, compost extracts and brewed teas, evaluating biology at stages with microscopy. Training objectives are not evidence of field efficacy.
+My summary: Training covers production of compost piles, nematode and protozoan preparations, compost extracts and brewed teas, evaluating biology at stages with microscopy. Training objectives are not evidence of field efficacy.
 
+
+Audit 2026-12-17: STILL UNVERIFIABLE (direct); indexed passage supports. Direct PDF inaccessible; publisher-indexed Workshop Overview corroborates anchor, nematode/protozoan methods, microscopy; no proof of aerobic condition in cited overview, removed specific adjective. https://www.soilfoodweb.com/wp-content/uploads/2025/02/WORKSHOP-HANDBOOK-JUNE-2025.pdf#page=4

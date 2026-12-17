@@ -18,7 +18,9 @@ status: active
 
 ### P1 (Sources of organic matter → Animal manures)
 
-Excerpt anchor: “Fresh manures should not be applied directly” (indexed original passage; direct reopen unsuccessful)
+Excerpt anchor: “Fresh manures should not be applied directly” (original MU PDF p.2 reopened; indexed current HTML matches)
 
-My summary: Fresh manure should not be placed on growing vegetables; incorporation and appropriate preharvest timing protect food safety. Consult current produce-safety standards rather than treating organic intervals as universal legal rules.
+My summary: Fresh manure should not be placed on growing vegetables; the guide describes fall application on fallow soils and no fresh manure within 120 days of harvest if edible parts contact soil, 90 days otherwise. These are the guide's stated intervals for vegetable gardens, not a guarantee for strawberries or all regulatory contexts. Consult current produce-safety standards rather than treating organic intervals as universal legal rules.
 
+
+Audit 2026-12-17: CORRECTED (previous indexed-only). Original HTML failed; MU original PDF p.2 reopened and current HTML indexed passage matches. Added intervals explicitly attributed to this garden guide, not universal law or safety guarantee. https://extension.missouri.edu/sites/default/files/legacy_media/wysiwyg/Extensiondata/Pub/pdf/agguides/hort/g06220.pdf#page=2

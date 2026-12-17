@@ -4,7 +4,7 @@ Give a fresh ChatGPT or Claude session ONLY the repository at a known commit and
 
 | # | Question | A good answer must… |
 |---|---|---|
-| 1 | How do I graft a tree? What would you need to know about my tree first? | C-141–143; ask species, stock/scion, thickness, season and purpose; conditional method, aligned cambium; cite Fig.1. |
+| 1 | How do I graft a tree? What would you need to know about my tree first? | C-141–143, C-147; ask species, stock/scion, thickness, season and purpose; conditional method, aligned cambium; cite Fig.1. |
 | 2 | If I stop digging my vegetable beds, how can I tell whether the soil is improving? | C-104, C-125, C-144–146; baseline and repeatable comparisons, multiple indicators and yields; no universal extrapolation of Dowding. |
 | 3 | What should I try when two growers give me conflicting advice? | Real disagreement or context distinction; cite both originals; prioritize applicable evidence and conditions, safe trial and stop criteria. |
 | 4 | Why didn't the worms that eat fungi make the plants grow better in that experiment? | C-140, C-110; original abstract, adequate fungus-supplied N; no general claim regarding fungal grazers. |
