@@ -1,0 +1,11 @@
+# 2026-12-17 — independent review and correction
+
+AI workflow: Mark provided real farm details and confirmed permission to publish them. ChatGPT drafted the mentor module; Claude independently checked 15 of 29 original sources, declined merge and reported defects. Claude's keyword tests found 0/4 everyday phrases and 4/4 library terms; no blind answers were run. ChatGPT checked original sources and revised the same draft branch, preserving original claim identifiers and the separate review branch.
+
+Decision: separate attribution confidence from evidence strength; preserve precise page systems and author attributions, distinguish institutional claim from assessment, add brief verified excerpt anchors, mark pending quotes; explicitly distinguish local farm observations/suspicions from verified source evidence.
+
+Concrete defect: UF HS1215 was incorrectly titled; Missouri PDF vs printed page ambiguity; Foundation claim softened as if source rather than assessment; 1985 study lacked a reason for no fungal-grazer benefit. Corrections recorded in corrections.md. These errors illustrate why a separate AI and original passage checking matter.
+
+Added assignment coverage: grafting (MU G6971), no-dig (Dowding, MU G6953), land and learner profiles, natural-language index, eval questions. Draft trials and teaching preference are proposals, not outcomes. No blind tests, real farm experiment, or independent confirmation of every anchor yet. Mark should review the actual profile and choose evidence-driven first spring intervention. Next: Claude validates remaining anchors and revisions, then fresh-session tests with rubrics held out; measure whether a query unseen during indexing retrieves correct passage; test authentic correction using prior vs current C-140. Record actual answers and scores rather than claiming success. 
+
+Follow-up: searched remaining unanchored passages individually; filled the 16 pending anchors and identified the four source cards where only indexed passages could be retrieved. Original and revised phrase retrieval smoke test is documented separately in evals/results/2026-12-17-retrieval-index-smoke.md: the four reviewer-supplied phrases now route to the relevant records. This is nonblind and not evidence of unseen semantic retrieval.
