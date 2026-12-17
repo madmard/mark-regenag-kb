@@ -21,7 +21,7 @@ Command: `grep -rliE "<pattern>" --include=*.md sources claims topics conflicts 
 | Test | Lay phrasing pattern | Files found | KB-vocabulary pattern | Files found |
 |---|---|---|---|---|
 | T5 nematodes | `worm.{0,20}fung\|fung.{0,20}worm` ("worms that eat fungi") | **0** | `fungal-feeding` | 3 |
-| T3 bedding on salad | `hog\|lettuce` ("hog bedding on lettuce") | 11, but all false hits ("hog" matches inside words like "though") | `fermented bedding\|fermentation` | 2 |
+| T3 bedding on salad | `hog\|lettuce` ("hog bedding on lettuce") | 11, but all false hits ("hog" matches inside "pathogen") | `fermented bedding\|fermentation` | 2 |
 | T1 budget vs sales goals | `sales goal` | **0** | `business plan` | 4 |
 | T8 pesticide residue | `weed killer\|herbicide residue` | **0** | `residue` | 4 |
 
