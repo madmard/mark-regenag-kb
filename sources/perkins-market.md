@@ -6,7 +6,7 @@ type: "practitioner course overview"
 url: "https://www.richardperkins.co/market-gardening/"
 date_published: "undated"
 date_accessed: "2026-12-16"
-permission: "Link and original paraphrase only; reproduction permission not established. No complete underlying source saved."
+permission: "Link, brief excerpt for verification and original paraphrase only; reproduction permission not established. No complete underlying source saved."
 status: active
 ---
 
@@ -14,13 +14,17 @@ status: active
 
 [Original publication](https://www.richardperkins.co/market-gardening/)
 
-## Passages (original paraphrases; not verbatim excerpts)
+## Passages (brief excerpt anchors and original paraphrases)
 
 ### P1 (Topics covered)
+
+Excerpt anchor: “Succession cropping”
 
 My summary: Training includes no-dig bed establishment, compost, microscopy, greenhouse and nursery production, rotations, succession schedules, workflow, postharvest handling and sales.
 
 ### P2 (2-DAY MARKET GARDENING TRAINING)
+
+Excerpt anchor: “efficiently and productively”
 
 My summary: Perkins advocates efficient management alongside soil protection; the page describes content, not quantified field results.
 

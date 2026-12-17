@@ -1,12 +1,17 @@
-# Grafting
+# How do I graft a tree?
 
-> PLACEHOLDER — synthesized note, to be written from claims in `claims/`.
+## First, ask Mark
+What species/cultivar is the tree and what scion do you want? Is the stock identified (rootstock or seedling)? What are the diameters of stock and scion, the tree's health/age, purpose (propagate, repair, add variety), and season? The orchard inventory is not specified in the profile. Compatibility and timing matter (C-141, C-143); don't offer a single recipe for all trees.
 
-## What the assistant needs to know first
-- TODO
+## Example: compatible similar-diameter stock and scion
+For a whip graft, study [MU Extension G6971, Fig.1](https://extension.missouri.edu/publications/g6971) before making cuts (C-142). This is a conditional example, not a recommendation for Mark's unidentified tree.
+1. Select compatible, healthy scion wood and stock; arrange the proper season for species/method.
+2. Prepare the complementary cuts according to Figure 1. Secure the stock and keep hands away from the blade; practice on spare wood first.
+3. Align the thin cambium layers just inside the bark on at least one side; don't simply align the centers if diameters differ.
+4. Bind the graft and use appropriate protection against drying; identify/label the cultivar and date.
+5. Check healing and protect new growth; check tape removal requirements for material used. If it fails, record condition and timing rather than repeating blindly.
 
-## Summary (with claim IDs)
-- TODO
+## How to teach
+Think of the living cambium as two thin matching strips that need to touch long enough to heal. Ask Mark to point to them on the illustration and explain why equal outer bark alignment alone may not suffice. Next day, ask him to recall compatibility, matching, wrapping and timing. Field mode: show only the next action with the safety and compatibility checks. No actual graft or learning result yet.
 
-## Open questions
-- TODO (link to `gaps.md`)
+Evidence: [C-141](../claims/C-141.md), [C-142](../claims/C-142.md), [C-143](../claims/C-143.md). The source is a general guide, not an identified tree's prescription.

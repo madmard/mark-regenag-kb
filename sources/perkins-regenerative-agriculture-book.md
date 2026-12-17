@@ -7,9 +7,9 @@ url: TODO
 date_published: TODO
 date_accessed: TODO
 permission: TODO
-status: active
+status: pending
 ---
 
-> PLACEHOLDER — no passages collected yet.
+ > Pending bibliographic lead only — no verified active passages; exclude from retrieval and use other active source cards.
 
 ## Passages

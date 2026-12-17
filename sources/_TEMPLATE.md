@@ -13,8 +13,10 @@ status: active   # active | corrected | retracted
 ## Passages
 
 ### P1 (p. __ / mm:ss)
-> Short quote (a sentence or two at most).
+> Brief exact excerpt anchor (respect permission and copyright; only a few words). If unavailable, mark pending; never invent.
 
-My summary: TODO
+Source says / My summary: TODO
+
+KB assessment (separate): TODO
 
 Conditions/context: TODO (climate, soil, scale)

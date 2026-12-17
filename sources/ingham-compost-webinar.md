@@ -6,7 +6,7 @@ type: "webinar description"
 url: "https://webinar.soilfoodweb.com/webinar-2-multiplying-the-beneficial-microbes/60203"
 date_published: "undated"
 date_accessed: "2026-12-16"
-permission: "Link and original paraphrase only; reproduction permission not established. No complete underlying source saved."
+permission: "Link, brief excerpt for verification and original paraphrase only; reproduction permission not established. No complete underlying source saved."
 status: active
 ---
 
@@ -14,13 +14,17 @@ status: active
 
 [Original publication](https://webinar.soilfoodweb.com/webinar-2-multiplying-the-beneficial-microbes/60203)
 
-## Passages (original paraphrases; not verbatim excerpts)
+## Passages (brief excerpt anchors and original paraphrases)
 
 ### P1 (Webinar 2: Multiplying the Beneficial Microbes)
+
+Excerpt anchor: “temperature, moisture and aeration levels”
 
 My summary: The method controls feedstocks, temperature, moisture and oxygen during composting and uses microscopy to assess organism groups before application. Only webinar description reviewed, not video or timestamps.
 
 ### P2 (Panel and description)
+
+Excerpt anchor: “increase their numbers”
 
 My summary: The stated goal is multiplication of desirable organisms. No safety assurance can be inferred from microscopy alone.
 

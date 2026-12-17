@@ -6,7 +6,7 @@ type: "government technical guidance"
 url: "https://www.nrcs.usda.gov/conservation-basics/soil/soil-health/soil-health-assessment"
 date_published: "undated"
 date_accessed: "2026-12-16"
-permission: "Link and original paraphrase only; reproduction permission not established. No complete underlying source saved."
+permission: "Link, brief excerpt for verification and original paraphrase only; reproduction permission not established. No complete underlying source saved."
 status: active
 ---
 
@@ -14,9 +14,11 @@ status: active
 
 [Original publication](https://www.nrcs.usda.gov/conservation-basics/soil/soil-health/soil-health-assessment)
 
-## Passages (original paraphrases; not verbatim excerpts)
+## Passages (brief excerpt anchors and original paraphrases)
 
 ### P1 (Soil Health Assessment — indicators)
+
+Excerpt anchor: “physical, chemical, and biological properties”
 
 My summary: Soil evaluation combines physical, chemical and biological measures; no single biological ratio measures all functions.
 
